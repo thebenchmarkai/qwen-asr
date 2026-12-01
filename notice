@@ -1,0 +1,27 @@
+Notice
+
+The Benchmark AI · Transcriber Audio to text (powered by Qwen3-ASR)
+
+The release ZIP contains only The Benchmark AI's compiled code. The components below are not included in the ZIP: the notebook downloads them when it runs, and each one keeps its own license. The Benchmark AI's code is licensed under PolyForm Noncommercial 1.0.0 (see license). The licenses listed were checked on 2026-11-30 against each project's package metadata or model card.
+
+Model weights (downloaded from Hugging Face in each session)
+- Qwen3-ASR-1.7B (Qwen team, Alibaba): Apache-2.0. https://huggingface.co/Qwen/Qwen3-ASR-1.7B
+- Qwen3-ForcedAligner-0.6B (Qwen team, Alibaba): Apache-2.0. https://huggingface.co/Qwen/Qwen3-ForcedAligner-0.6B
+- pyannote/speaker-diarization-3.1 (optional speaker identification): gated access; accept its conditions on Hugging Face. This version does not install pyannote.audio.
+
+Python packages (from PyPI)
+- qwen-asr 0.0.6: Apache-2.0
+- transformers 4.57.6: Apache-2.0
+- accelerate 1.12.0: Apache-2.0
+- huggingface_hub 0.36.2 and hf-xet: Apache-2.0
+- nagisa 0.2.11: MIT
+- soynlp 0.0.493 (required by qwen-asr): GPL-3.0
+- silero-vad 6.2.0 (voice activity model): MIT
+- librosa: ISC (installed only if the runtime does not have it)
+- soundfile: BSD-3-Clause. Its wheels include libsndfile, licensed under LGPL-2.1 or later.
+- numpy: BSD-3-Clause
+- PyTorch: BSD-3-Clause, with other permissive licenses for bundled components
+- Cython 3.x (used only to compile the package, not included in it): Apache-2.0
+
+System software (installed with apt-get)
+- ffmpeg (audio extraction and optional video output): LGPL-2.1 or later, or GPL, depending on the build installed in the runtime.
