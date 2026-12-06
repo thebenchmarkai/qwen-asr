@@ -7,7 +7,6 @@ The release ZIP contains only The Benchmark AI's compiled code. The components b
 Model weights (downloaded from Hugging Face in each session)
 - Qwen3-ASR-1.7B (Qwen team, Alibaba): Apache-2.0. https://huggingface.co/Qwen/Qwen3-ASR-1.7B
 - Qwen3-ForcedAligner-0.6B (Qwen team, Alibaba): Apache-2.0. https://huggingface.co/Qwen/Qwen3-ForcedAligner-0.6B
-- pyannote/speaker-diarization-3.1 (optional speaker identification): gated access; accept its conditions on Hugging Face. This version does not install pyannote.audio.
 
 Python packages (from PyPI)
 - qwen-asr 0.0.6: Apache-2.0
